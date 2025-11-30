@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Plantas y Tú - Aprendiendo sobre la Naturaleza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header con título principal -->
+    <header class="site-header">
+        <div class="header-content">
+            <h1>🌱 Las Plantas y Tú 🌱</h1>
+            <p class="subtitle">Descubriendo el maravilloso mundo de las plantas</p>
+        </div>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#inicio" class="nav-link active">Inicio</a></li>
+            <li class="nav-item"><a href="#fotosintesis" class="nav-link">Fotosíntesis</a></li>
+            <li class="nav-item"><a href="#germinacion" class="nav-link">Germinación</a></li>
+            <li class="nav-item"><a href="#juegos" class="nav-link">Actividades</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <!-- Sección de Inicio -->
+        <section id="inicio" class="section active">
+            <div class="welcome-hero">
+                <div class="welcome-content">
+                    <div class="welcome-text">
+                        <h2>¡Hola pequeño explorador!</h2>
+                        <p>Descubre el maravilloso mundo de las plantas y aprende cómo crecen y se alimentan. Acompaña a una pequeña semilla en su viaje para convertirse en una hermosa planta llena de vida.</p>
+                        <button class="cta-button pulse">
+                            <span>¡Vamos a aprender!</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12H19M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="welcome-illustration">
+                        <img src="images/growth.png" alt="Crecimiento de plantas" class="floating">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Fotosíntesis -->
+        <section id="fotosintesis" class="section">
+            <div class="content-container">
+                <div class="content-image left">
+                    <img src="images/photosynthesis.png" alt="Proceso de fotosíntesis" class="illustration">
+                </div>
+                <div class="content-text right">
+                    <h2>🌞 La Fotosíntesis</h2>
+                    <p>¿Sabías que las plantas son como pequeñas fábricas de comida? 🌿</p>
+                    <p>La fotosíntesis es el proceso mediante el cual las plantas fabrican su propio alimento usando tres ingredientes principales:</p>
+                    <ul class="fun-list">
+                        <li>🌞 <strong>Luz del sol</strong>: Es la energía que enciende la fábrica de comida de la planta. ¡Sin sol, la fotosíntesis no ocurre!</li>
+                        <li>💧 <strong>Agua que absorben por las raíces</strong>: Las plantas tienen raíces que funcionan como pajitas que toman agua del suelo. El agua viaja por toda la planta hasta las hojas donde ocurre la magia.</li>
+                        <li>🌬️ <strong>Dioxido de carbono del aire</strong>: Es un gas que está en el aire que respiramos. Las plantas lo toman por pequeñas aberturas en sus hojas llamadas estomas.</li>
+                    </ul>
+                    <p>¡Y producen oxígeno que nosotros respiramos todos los días! ✨</p>
+                    <a href="https://www.youtube.com/watch?v=SljwLkjPlmc" target="_blank" rel="noopener noreferrer" class="interactive-button">¡Haz clic para ver cómo funciona!</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Germinación -->
+        <section id="germinacion" class="section">
+            <div class="content-container reverse">
+                <div class="content-text left">
+                    <h2>🌱 La Germinación</h2>
+                    <p>Es el proceso por el cual una semilla se convierte en una nueva planta.</p>
+                    <p>¿Qué necesitan las semillas para germinar?</p>
+                    <ol class="steps-list">
+                        <li>💧 Agua para activar el crecimiento</li>
+                        <li>🌡️ Una temperatura adecuada</li>
+                        <li>🌬️ Oxígeno para respirar</li>
+                        <li>🌱 Algunas necesitan luz, otras oscuridad</li>
+                    </ol>
+                    <p class="fun-fact"><strong>Dato curioso:</strong> ¡Algunas semillas pueden permanecer dormidas por años hasta que las condiciones sean las adecuadas para germinar!</p>
+                    <div class="interactive-seed">
+                        <p>¡Toca la semilla para verla crecer!</p>
+                        <div class="seed-button" id="seed-button">🌱</div>
+                    </div>
+                </div>
+                <div class="content-image right">
+                    <img src="images/germination.png" alt="Proceso de germinación" class="illustration">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Actividades -->
+        <section id="juegos" class="section">
+            <div class="games-container">
+                <div class="game-cards">
+                    <div class="game-card">
+                        <h3>🌱 Cultiva tu Planta</h3>
+                        <div class="card-content">
+                            <p>Aprende a cultivar tu propia planta en casa con materiales sencillos:</p>
+                            <ul class="materiales">
+                                <li>Frasco de vidrio transparente</li>
+                                <li>Algodón o papel absorbente</li>
+                                <li>Semillas de frijol o lenteja</li>
+                                <li>Agua</li>
+                            </ul>
+                            <p class="instruccion">¡Observa cómo crece tu planta día a día!</p>
+                        </div>
+                    </div>
+
+                    <div class="game-card">
+                        <h3>🧠 Memoria de Plantas</h3>
+                        <div class="card-content">
+                            <p>Pon a prueba tu memoria con este divertido juego de encontrar parejas de plantas.</p>
+                            <div class="memory-game">
+                                <p class="instruccion">Toca las cartas para encontrar los pares iguales</p>
+                                <div class="memory-grid">
+                                    <!-- Las tarjetas se generarán con JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="game-card">
+                        <h3>🎨 Macetas Creativas</h3>
+                        <div class="card-content">
+                            <p>Crea tus propias macetas personalizadas con estos materiales:</p>
+                            <ul class="materiales">
+                                <li>Macetas pequeñas de barro</li>
+                                <li>Pinturas no tóxicas</li>
+                                <li>Semillas de girasol enano</li>
+                                <li>Tierra para macetas</li>
+                            </ul>
+                            <p class="instruccion">¡Déjate llevar por tu creatividad!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Para seguir aprendiendo</h4>
+                <ul class="footer-links">
+                    <li><a href="file:///C:/Users/Tania%20Ovando/AppData/Local/Microsoft/Windows/INetCache/IE/YNTC6E62/Grow@Home-Guide-5.5x8.5-spanish[1].pdf" target="_blank">Actividades para hacer en casa</a></li>
+                    <li><a href="https://www.scribd.com/document/629974858/LA-GERMINACION-Y-PARTES-DE-LA-PLANTA" target="_blank">Más recursos educativos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Para padres y educadores</h4>
+                <ul class="footer-links">
+                    <li><a href="https://rjb.csic.es/jardinbotanico/ficheros/documentos/Las_Plantas_Guia_de_Lectura.pdf" target="_blank">Guía de lectura sobre plantas</a></li>
+                    <li><a href="https://www.plt.org/educator-tips/11-consejos-para-padres-para-conectar-a-los-ninos-a-la-naturaleza/" target="_blank">11 consejos para conectar a los niños con la naturaleza</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Las Plantas y Tú - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
